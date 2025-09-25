@@ -17,3 +17,15 @@
 # name = input("Enter your name: ")
 
 # print(len(name))
+
+colors = []
+
+temp = input("Enter color: ")
+
+colors.append(temp)
+
+temp = input("Enter another color: ")
+
+colors.insert(0, temp)
+
+print(colors)
