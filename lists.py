@@ -19,6 +19,7 @@
 # print(len(name))
 
 colors = []
+numbers = []
 
 temp = input("Enter color: ")
 
