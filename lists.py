@@ -26,6 +26,15 @@ colors.append(temp)
 
 temp = input("Enter another color: ")
 
-colors.insert(0, temp)
+colors.insert(10, temp)
 
 print(colors)
+
+# values
+colors.remove("Blue")
+
+# last item
+popped = colors.pop()
+
+# indexes
+colors.pop(2)
